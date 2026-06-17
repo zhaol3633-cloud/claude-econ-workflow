@@ -114,11 +114,14 @@ echo ""
 echo ">>> Research vault ready: $VAULT_DIR"
 echo ""
 
-# ── Step 5: Routing table ──────────────────────────────────────────────
+# ── Step 5: Install routing table ───────────────────────────────────────
 
-echo ">>> Routing table template:"
-echo "    $SCRIPT_DIR/claude-routing/CLAUDE.md"
-echo "    Merge this into your ~/.claude/CLAUDE.md"
+echo ">>> Installing routing table..."
+
+python "$SCRIPT_DIR/scripts/install_routing.py" 2>/dev/null || {
+    echo "  [warn] Routing install failed. To install manually:"
+    echo "    Merge $SCRIPT_DIR/claude-routing/CLAUDE.md into ~/.claude/CLAUDE.md"
+}
 echo ""
 
 # ── Step 6: Journal database (optional) ────────────────────────────────
@@ -136,9 +139,8 @@ echo "  Setup complete!"
 echo "============================================"
 echo ""
 echo "  Next steps:"
-echo "  1. Merge claude-routing/CLAUDE.md into ~/.claude/CLAUDE.md"
-echo "  2. Restart Claude Code"
-echo "  3. Say '开始研究' to begin"
+echo "  1. Restart Claude Code"
+echo "  2. Say '开始研究' to begin"
 echo ""
 echo "  Vault: $VAULT_DIR"
 echo "  Skills: $SKILLS_DIR"

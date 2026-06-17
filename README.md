@@ -33,17 +33,14 @@ bash setup.sh
 ```
 
 `setup.sh` 会做五件事：
-1. 从 GitHub 克隆 3 个依赖 skill
+1. 从 GitHub 克隆 3 个依赖 skill → `~/.claude/skills/`
 2. 从本地 `skills/` 目录复制 5 个经管定制 skill
 3. 安装文档转换工具（docx/pdf/xlsx → Markdown）
 4. 在 `~/research-vault/` 初始化研究 vault
-5. 可选安装期刊等级数据库（`--with-journal-db`）
+5. 注入工作流路由表到 `~/.claude/CLAUDE.md`
+6. 可选安装期刊等级数据库（`--with-journal-db`）
 
-### 3. 配路由
-
-把 `claude-routing/CLAUDE.md` 内容合并到你自己的 `~/.claude/CLAUDE.md`（或直接复制）。
-
-### 4. 开始
+### 3. 开始
 
 重启 Claude Code，说"开始研究"或"写论文"，路由自动生效。
 
