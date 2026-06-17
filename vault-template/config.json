@@ -1,0 +1,25 @@
+{
+  "output_lang": "zh",
+  "directions": [],
+  "templates": {
+    "regeneration_threshold": 0.2,
+    "registry": {}
+  },
+  "web_search": {
+    "default_top": 10,
+    "min_citations": 5,
+    "openalex_email": "",
+    "openalex_api_key": "",
+    "semantic_scholar_api_key": "",
+    "clipper_inbox": "workspace/web-inbox",
+    "output_root": "paper/web_search",
+    "arxiv_fulltext_default": true,
+    "arxiv_output_root": "paper/web_search",
+    "arxiv_fulltext_priority": ["html", "tex", "pdf", "api"],
+    "domain_profiles": {},
+    "sources": ["openalex", "semanticscholar", "arxiv"]
+  },
+  "report_generation": {
+    "include_reference_sections": false
+  }
+}

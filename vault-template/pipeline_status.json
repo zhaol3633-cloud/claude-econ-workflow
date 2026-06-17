@@ -1,0 +1,21 @@
+{
+  "stage": "init",
+  "direction": "",
+  "paper_count": 0,
+  "completed": ["init"],
+  "last_action": null,
+  "last_action_desc": "Vault initialized. Set direction to begin.",
+  "next_actions": ["set_direction"],
+  "stages": {
+    "vault_ready":       {"next": "searching",                "desc": "文献库就绪，等待设定方向"},
+    "searching":         {"next": "awaiting_download",        "desc": "搜索论文中"},
+    "awaiting_download": {"next": "papers_collected",         "desc": "等待用户下载 PDF"},
+    "papers_collected":  {"next": "ingested",                 "desc": "PDF 待处理"},
+    "ingested":          {"next": "literature_reviewed",      "desc": "论文已入库，可进行综述分析"},
+    "literature_reviewed":{"next": "empirical_done",           "desc": "文献综述完成，用户做实证"},
+    "empirical_done":    {"next": "paper_drafted",            "desc": "实证完成，可写论文"},
+    "paper_drafted":     {"next": "aigc_reduced",             "desc": "论文初稿完成，待降 AI"},
+    "aigc_reduced":      {"next": "reviewed",                 "desc": "已降 AI，待审稿"},
+    "reviewed":          {"next": "submission_ready",         "desc": "审稿完成，可投稿"}
+  }
+}
